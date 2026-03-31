@@ -17,8 +17,7 @@ Systems Engineer with a unique blend of technical expertise and organizational s
 - 🤖 Integrating LLMs for market research and organizational management analysis.
 
 ### 📫 Connect with me
-- 💼 [LinkedIn](TU_LINK_AQUI)
-- 📧 [Email](TU_CORREO_AQUI)
+- 💼 [LinkedIn](https://www.linkedin.com/in/nelson-andres-salinas-zapata-1aa88828b/)
 - 📍 Based in Medellín, Colombia
 
 ---
