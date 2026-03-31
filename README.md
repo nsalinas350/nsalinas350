@@ -1,16 +1,24 @@
-## Hi there 👋
+## Hi, i´m Nelson👋
 
-<!--
-**nsalinas350/nsalinas350** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### Systems Engineer | Optimization & Data Science Specialist
+Systems Engineer with a unique blend of technical expertise and organizational strategy. I bridge the gap between advanced data modeling and business goals, using my background in econometrics and marketing research to build AI-driven solutions that actually make sense for the bottom line. I don’t just process data; I translate it into growth and financial stability
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🛠 Tech Stack & Tools
+- **Languages:** Python (Pandas, NumPy, Scikit-Learn), SQL (Advanced querying & optimization), R.
+- **Optimization:** PuLP, SciPy, Gurobi (Resource allocation & logistics).
+- **Data Engineering:** PySpark, BigQuery, ETL Pipelines.
+- **Business Intelligence:** Integration of M365 (Excel/Power Query) with Python automation.
+
+### 📈 What I'm working on
+- 🚀 Developing logistics optimization algorithms for fleet routing.
+- 📊 Building credit risk models using econometric and machine learning approaches.
+- 🤖 Integrating LLMs for market research and organizational management analysis.
+
+### 📫 Connect with me
+- 💼 [LinkedIn](TU_LINK_AQUI)
+- 📧 [Email](TU_CORREO_AQUI)
+- 📍 Based in Medellín, Colombia
+
+---
