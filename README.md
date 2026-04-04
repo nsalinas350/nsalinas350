@@ -37,7 +37,7 @@ I am a Systems Engineer with a unique blend of technical expertise and organizat
 
 ### 📂 Featured Projects
 Since 2021, I have been involved in multiple multidisciplinary analytics initiatives. I invite you to explore my repositories to see some of my public work, where I apply mathematical rigor to solve real-world challenges. Key projects include:
-- **FullStack-Route-Optimization-E2E**: An end-to-end optimization engine using Linear Programming and Python to minimize logistical routes, focusing on operational efficiency and cost reduction.
+- **[FullStack-Route-Optimization-E2E](https://github.com/nsalinas350/FullStack-Route-Optimization-E2E)**: An end-to-end optimization engine using Linear Programming and Python to minimize logistical routes, focusing on operational efficiency and cost reduction.
 
 ### 📫 Connect with me
 - 💼 [LinkedIn](https://www.linkedin.com/in/nelson-andres-salinas-zapata-1aa88828b/)
