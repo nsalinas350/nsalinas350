@@ -39,6 +39,7 @@ I am a Systems Engineer with a unique blend of technical expertise and organizat
 Since 2021, I have been involved in multiple multidisciplinary analytics initiatives. I invite you to explore my repositories to see some of my public work, where I apply mathematical rigor to solve real-world challenges. Key projects include:
 - **[covid19-impact-analysis-colombia-2021](https://github.com/nsalinas350/covid19-impact-analysis-colombia-2021)**: A comprehensive epidemiological study using RMarkdown and exploratory statistics to quantify pandemic trends, focusing on data integrity, distribution patterns, and reproducible research.
 - **[FullStack-Route-Optimization-E2E](https://github.com/nsalinas350/FullStack-Route-Optimization-E2E)**: An end-to-end optimization engine using Linear Programming and Python to minimize logistical routes, focusing on operational efficiency and cost reduction.
+- **[auditoria-recorridos-terrestres](https://github.com/nsalinas350/auditoria-recorridos-terrestres)**: An end-to-end data engineering and audit system built with Python and PostgreSQL to identify operational anomalies, unstandardized logs, and mileage deviations in land logistics, integrating simulation logic and advanced relational modeling to improve operational tracking.
 
 ### 📫 Connect with me
 - 💼 [LinkedIn](https://www.linkedin.com/in/nelson-andres-salinas-zapata-1aa88828b/)
